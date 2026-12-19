@@ -1,0 +1,18 @@
+{
+  "name": "health-vietnam",
+  "version": "0.1.0",
+  "description": "Multilingual evidence-based medical Q&A, lab interpretation (SI mmol/L & mg/dL), WHO Asia-Pacific nutrition planning, family wellness calculators, and 8-language Southeast Asia health navigation via Health Vietnam's zero-auth Remote MCP.",
+  "author": {
+    "name": "Health Vietnam"
+  },
+  "keywords": [
+    "health",
+    "medical-qa",
+    "clinical-calculators",
+    "lab-results",
+    "nutrition",
+    "who-asia-pacific",
+    "multilingual",
+    "mcp"
+  ]
+}
